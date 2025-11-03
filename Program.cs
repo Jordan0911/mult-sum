@@ -4,7 +4,7 @@
         {
             static bool Multcheck(int a, int b, int n)
             {
-
+             
                 if (n % a == 0 && n % b == 0)
                 {
                     return true;
